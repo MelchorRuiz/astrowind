@@ -4,11 +4,12 @@ Proyecto simplificado basado en AstroWind para aprender sobre automatización de
 
 ## Comandos
 
-| Comando         | Acción                                  |
-| :-------------- | :-------------------------------------- |
-| `npm run dev`   | Inicia servidor de desarrollo           |
-| `npm run build` | Construye el sitio para producción      |
-| `npm run preview` | Previsualiza el build de producción   |
+| Comando           | Acción                                  |
+| :---------------- | :-------------------------------------- |
+| `pnpm install`    | Instala dependencias                    |
+| `pnpm run dev`    | Inicia servidor de desarrollo           |
+| `pnpm run build`  | Construye el sitio para producción      |
+| `pnpm run preview`| Previsualiza el build de producción     |
 
 ## Estructura del Proyecto
 
@@ -26,3 +27,4 @@ src/
 - Astro 7
 - Tailwind CSS 4
 - TypeScript
+- pnpm
